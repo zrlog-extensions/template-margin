@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "template-margin",
+  "name": "Margin",
+  "author": "ZrLog",
+  "description": "A single reading column for essays, notes and footnotes.",
+  "repository": "https://example.invalid/template-margin",
+  "engine": "freemarker",
+  "sourceDirectory": ".",
+  "testedRuntime": "3.9.2",
+  "preview": "https://example.invalid/template-margin/preview.png",
+  "createdDate": "2026-12-13 00:00:00",
+  "tags": [
+    "页边"
+  ],
+  "distribution": {
+    "mode": "shared",
+    "target": "github-release"
+  },
+  "latestRelease": null
+}
